@@ -62,8 +62,8 @@ Member: withdraw()  ──▶  pays accrued[msg.sender], zeroed before the trans
 
 ```shell
 forge build
-forge test           # 18 example tests (checks 1–7, incl. a member-joins/leaves-mid-cycle test)
-                      # + the invariant suite (19 total)
+forge test           # 19 example tests (checks 1–7, incl. a member-joins/leaves-mid-cycle test)
+                      # + the invariant suite (20 total)
 ```
 
 `test/CooperativeTreasury.t.sol` includes the deliverable's required "member joining and
